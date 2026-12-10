@@ -1,3 +1,4 @@
+O código está dividido em células com # %%, um recurso da extensão Jupyter do VS Code. Assim, executo o script por partes e vejo os resultados em uma aba lateral.
 #%%
 import pandas as pd
 #%%
